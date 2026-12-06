@@ -58,3 +58,27 @@ kubectl get ingress -n app
 
 ## Evidências
 
+### 1. Teste da API no Docker Compose
+![API Health no Docker Compose](01-docker-compose-health.png)
+
+### 2. Criação do Cluster Kind e NGINX Ingress Controller
+![Cluster Kind e Ingress Controller](02-cluster-kind-e-ingress-controller.png)
+
+### 3. PersistentVolumeClaim (PVC) em estado Bound
+![PVC Bound](03-pvc-bound.png)
+
+### 4. Todos os Pods e Ingress em execução (1/1 Running)
+![Pods e Ingress Running](04-pods-e-ingress-running.png)
+
+### 5. Frontend acessível via Ingress com mensagens salvas
+![Frontend via Ingress](05-frontend-via-ingress.png)
+
+### 6. Endpoint `/api/mensagens` respondendo via Ingress
+![API Mensagens via Ingress](06-api-mensagens-via-ingress.png)
+
+### 7. Teste de Persistência (StatefulSet recriando `postgres-0`)
+![Teste de Persistência Postgres](07-teste-persistencia-postgres.png)
+
+### 8. Teste de Alta Disponibilidade (Deployment recriando réplica do Backend)
+![Teste de Alta Disponibilidade Backend](08-teste-alta-disponibilidade-backend.png)
+
