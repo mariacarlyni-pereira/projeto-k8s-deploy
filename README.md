@@ -54,3 +54,7 @@ kubectl get ingress -n app
 - Aplicação (Frontend): `http://localhost/`
 - API Healthcheck: `http://localhost/api/health`
 - API Mensagens: `http://localhost/api/mensagens`
+
+
+## Evidências
+
